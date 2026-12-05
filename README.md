@@ -38,6 +38,7 @@ HTML, CSS, JavaScript, localStorage. Без сборки, без внешних 
 ## Ссылки
 
 - Код: https://github.com/l9902ig-debug/puls-task-tracker
+- Демо: https://l9902ig-debug.github.io/puls-task-tracker/
 - Подробный кейс: [case.md](case.md)
 
 ## Цена
