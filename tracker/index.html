@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#3556E8">
+  <title>Пульс — задачи команды</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app" class="app"></div>
+
+  <dialog id="task-dialog" class="sheet"></dialog>
+  <dialog id="project-dialog" class="sheet"></dialog>
+  <dialog id="user-dialog" class="sheet"></dialog>
+  <dialog id="profile-dialog" class="sheet"></dialog>
+  <dialog id="confirm-dialog" class="sheet sheet-narrow"></dialog>
+
+  <input type="file" id="import-json" accept=".json,application/json" hidden>
+  <input type="file" id="import-csv" accept=".csv,text/csv" hidden>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="logic.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
